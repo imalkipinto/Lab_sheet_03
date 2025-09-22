@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Lab03</string>
+
+    <string name="answer_format">Answer: %1$.4f</string>
+</resources>
